@@ -29,6 +29,7 @@ Skills that teach AI assistants to write Glot correctly the first time. Glot is 
 | [`agent-risk-limits`](skills/agent-risk-limits/SKILL.md) | An assistant can trade on an exchange account and must check each order against written limits |
 | [`position-size`](skills/position-size/SKILL.md) | Working out an order size from equity, risk per order and the stop, fitted to lot and minimum rules |
 | [`trade-journal`](skills/trade-journal/SKILL.md) | Recording why each order was placed and reviewing past trades |
+| [`strategy-check`](skills/strategy-check/SKILL.md) | Reviewing a strategy or bot workflow for common flaws before it runs |
 
 Skills show the assistant how; the Glot MCP server (`glot-mcp`) lets it check code, convert and backtest for real. The two work best together.
 
