@@ -27,6 +27,7 @@ Skills that teach AI assistants to write Glot correctly the first time. Glot is 
 | [`glot-backtest-honestly`](skills/glot-backtest-honestly/SKILL.md) | Running, optimizing or explaining a backtest |
 | [`glot-fix-errors`](skills/glot-fix-errors/SKILL.md) | A check, run or backtest fails with a `GLT-` code |
 | [`agent-risk-limits`](skills/agent-risk-limits/SKILL.md) | An assistant can trade on an exchange account and must check each order against written limits |
+| [`position-size`](skills/position-size/SKILL.md) | Working out an order size from equity, risk per order and the stop, fitted to lot and minimum rules |
 
 Skills show the assistant how; the Glot MCP server (`glot-mcp`) lets it check code, convert and backtest for real. The two work best together.
 
