@@ -54,7 +54,7 @@ History: `close[1]` is the previous bar. Index names, not calls: write `let uppe
 2. **Drawing is top level only** (`GLT-E0611`): `plot`, `plotshape`, `fill` once per bar, never inside `if`.
 3. **`na` is a value:** any operation with `na` gives `na`; test with `x is na`; replace with `x ?? 0`.
 4. **Orders only in `strategy` or `expert`** (`GLT-E0701`).
-5. **`risk_pct` needs a stop** (`GLT-E0301`). Prefer `risk_pct` or `equity_pct`; `lots` makes the bot not portable (`GLT-W0301`).
+5. **`risk_pct` needs a stop** (`GLT-E0301`). Prefer `risk_pct` or `equity_pct`; `lots` makes the bot not portable (`GLT-W0301`). **Write the percent sign:** `risk_pct(1%)`, `input risk = 1% (title = "Risk per trade", min = 0.1%)`. A plain `risk_pct(1.0)` would mean 100% of equity, not 1%.
 6. **Units are checked:** price plus a plain number is `GLT-E0801`. Money is exact decimal.
 7. Functions take what they need as parameters: `fn range_pct(a: float) -> float { ... }`.
 
